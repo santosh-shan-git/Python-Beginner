@@ -1,0 +1,43 @@
+##dictt={'sachin':4156799980,'aarnav':6780987765,'karthik':1120098765,'abirham':1126786954}
+##for num in dictt:
+##    print(num,dictt[num])
+##dictt['arun']=4567890123
+##print(dictt)
+##del(dictt['karthik'])
+##print(dictt)
+##dictt['arun']=1234567890
+##print(dictt)
+##print(dictt.keys())
+##print(dictt.values())
+
+##lst=[]
+##def function(strr):
+##    global num
+##    for num in strr:
+##        if 'a' in num:
+##            lst.append(num)
+##        if 'e' in num:
+##            lst.append(num)
+##        if 'i' in num:
+##            lst.append(num)
+##        if 'o' in num:
+##            lst.append(num)
+##        if 'u' in num:
+##            lst.append(num)
+##    return lst
+##print('Enter str')
+##strr=input()
+##print(function(strr))
+
+lst=[]
+dictt={'apple':1,'banana':2,'carrot':6,'grapefruit':3,'jackfruit':4}
+for num in dictt:
+    dictt[num]=dictt[num] + 5
+    lst.append(dictt[num])
+print(dictt)
+lst.sort()
+for numi in lst:
+    for var in dictt:
+        if dictt[var]==numi:
+            print(var,dictt[var])
+        
